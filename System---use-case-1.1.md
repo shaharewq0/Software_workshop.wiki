@@ -1,4 +1,4 @@
-![](C:/Users/Daniel/Desktop/TEMP.jpg)**Name**: System initialization
+**Name**: System initialization
 
 **Actors**: User
 
