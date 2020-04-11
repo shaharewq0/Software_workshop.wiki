@@ -11,5 +11,5 @@
 * delete old system role of the user
 * give new system role of registered to the user
 
-![Diagram 2020-04-11 15-24-57](https://user-images.githubusercontent.com/37580571/79043580-a7803000-7c08-11ea-88ea-bf6215f093e7.png)
+![Diagram 2020-04-11 15-47-48](https://user-images.githubusercontent.com/37580571/79044077-d1872180-7c0b-11ea-97f9-87e2c4b4e346.png)
 
