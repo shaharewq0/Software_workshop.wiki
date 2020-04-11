@@ -9,4 +9,4 @@
 **Actions**:
 * The system will show the user all the details about the store.
 
-![TEMP](https://user-images.githubusercontent.com/37580571/79046175-fed9cc80-7c17-11ea-9237-f5f5f4ea20e0.jpg)
+![Diagram 2020-04-11 17-15-46](https://user-images.githubusercontent.com/37580571/79046196-1ca73180-7c18-11ea-8d18-f699fad83a74.png)
