@@ -1,5 +1,7 @@
 **Name**: user login
 
+**Actor**: User
+
 **Pre-Condition**: the user has a system role of registered
 
 **Parameters**: i.d. , password
