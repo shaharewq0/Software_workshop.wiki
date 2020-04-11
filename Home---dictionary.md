@@ -31,7 +31,8 @@ to understand better the project u must understand all the characters
 
 **Other**
 * Appoint - represent who appoint the user
-* Hashing protocol - the protocol to keep user security  
-* External components
+* Hashing protocol - the protocol to keep user security 
+ 
+**External components**
 * Payment system - a system to allow transactions
 * Supply system - a system to allow buying and selling
