@@ -1,0 +1,13 @@
+**Name**: Collect Money	
+
+**Actor**: payment system
+
+**Pre-Condition**: there is an external payment system
+
+**Parameter**: shopping cart
+
+**Actions**:
+* The payment system will ask the user to select a payment way.
+* The user will select the way and send his payment info.
+* The payment system will charge the user with the sum of price of all products in the shopping cart. 
+
